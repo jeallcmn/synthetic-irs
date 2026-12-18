@@ -1,0 +1,63 @@
+{
+  "type": "cabinets",
+  "name": "4x12A slant closed 4x12 (estimated)",
+  "speaker_centers_m": [
+    [
+      0,
+      0
+    ],
+    [
+      0.35,
+      0
+    ],
+    [
+      0,
+      0.35
+    ],
+    [
+      0.35,
+      0.35
+    ]
+  ],
+  "secondary_speaker_attenuation_db": 12,
+  "speaker_depth_offsets_m": [
+    0,
+    0,
+    0.04,
+    0.04
+  ],
+  "speaker_tilt_degrees": [
+    0,
+    0,
+    12,
+    12
+  ],
+  "coloration_ir": {
+    "name": "4x12a",
+    "mix_percent": 50
+  },
+  "enclosure_coupling": {
+    "interior_dimensions_m": [
+      0.73,
+      0.72,
+      0.285
+    ],
+    "speaker_origin_m": [
+      0.19,
+      0.185
+    ],
+    "mode_q": 6,
+    "strength_per_speaker": 0.25,
+    "include_second_depth_mode": true
+  },
+  "mic_position_m": [
+    0.04,
+    0
+  ],
+  "effective_depth_m": 0.13,
+  "base_resonance_db": 1.8,
+  "resonance_width_octaves": 0.45,
+  "resonance_hz": 120,
+  "open_back_corner_hz": 0,
+  "default_eq": "treble-cut"
+}

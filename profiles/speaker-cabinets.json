@@ -1,0 +1,28 @@
+{
+  "speaker_cabinets": {
+    "c8r": ["open-1x8"],
+    "p10q": ["open-1x10", "open-4x10"],
+    "blue": ["open-1x12", "open-2x12"],
+    "cl80": ["closed-1x12", "closed-2x12", "4x12a", "4x12os"],
+    "m65h": ["closed-1x12", "closed-2x12", "4x12a", "4x12os", "open-1x12", "open-2x12"],
+    "65-alt": ["closed-1x12", "closed-2x12", "4x12a", "4x12os", "open-1x12", "open-2x12"],
+    "h75": ["closed-1x12", "closed-2x12", "4x12a", "4x12os", "open-1x12", "open-2x12"],
+    "h150": ["closed-1x12", "closed-2x12", "4x12a", "4x12os", "open-1x12", "open-2x12"],
+    "h30": ["closed-1x12", "closed-2x12", "4x12a", "4x12os", "open-1x12", "open-2x12"],
+    "m65": ["closed-1x12", "closed-2x12", "4x12a", "4x12os", "open-1x12", "open-2x12"],
+    "gb": ["closed-1x12", "closed-2x12", "4x12a", "4x12os", "open-1x12", "open-2x12"],
+    "t75": ["closed-1x12", "closed-2x12", "4x12a", "4x12os"],
+    "v-type": ["closed-1x12", "closed-2x12", "4x12a", "4x12os"],
+    "v30": ["closed-1x12", "closed-2x12", "4x12a", "4x12os"],
+    "dv77": ["closed-1x12", "closed-2x12", "4x12a", "4x12os"],
+    "gb128": ["closed-1x12", "closed-2x12", "4x12a", "4x12os"],
+    "sthg": ["closed-1x12", "closed-2x12", "4x12a", "4x12os"],
+    "c12k": ["open-1x12", "open-2x12"],
+    "c12n": ["open-1x12", "open-2x12"],
+    "p12n": ["open-1x12", "open-2x12"],
+    "p12q": ["open-1x12", "open-2x12"],
+    "p12r": ["open-1x12", "open-2x12"],
+    "p15n-nb": ["open-1x12", "open-2x12"],
+    "st65": ["open-1x12", "open-2x12"]
+  }
+}

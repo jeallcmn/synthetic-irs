@@ -1,0 +1,23 @@
+{
+  "type": "cabinets",
+  "name": "Open-back 1x8 (estimated)",
+  "coloration_ir": {
+    "name": "open-108",
+    "mix_percent": 50
+  },
+  "speaker_centers_m": [
+    [
+      0,
+      0
+    ]
+  ],
+  "mic_position_m": [
+    0.03,
+    0
+  ],
+  "effective_depth_m": 0.09,
+  "base_resonance_db": 1.8,
+  "resonance_width_octaves": 0.45,
+  "open_back_corner_hz": 260,
+  "default_eq": "open-back"
+}

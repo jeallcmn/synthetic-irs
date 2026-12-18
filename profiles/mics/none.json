@@ -1,0 +1,7 @@
+{
+  "type": "mics",
+  "name": "No microphone EQ (estimated omnidirectional capture)",
+  "pattern": "omni",
+  "proximity_db": 0,
+  "response": null
+}

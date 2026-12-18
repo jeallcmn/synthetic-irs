@@ -1,0 +1,29 @@
+{
+  "type": "cabinets",
+  "name": "Closed-back horizontal 2x12 (estimated)",
+  "coloration_ir": {
+    "name": "closed-212",
+    "mix_percent": 50
+  },
+  "speaker_centers_m": [
+    [
+      0,
+      0
+    ],
+    [
+      0.35,
+      0
+    ]
+  ],
+  "secondary_speaker_attenuation_db": 12,
+  "mic_position_m": [
+    0.04,
+    0
+  ],
+  "effective_depth_m": 0.13,
+  "base_resonance_db": 1.8,
+  "resonance_width_octaves": 0.45,
+  "open_back_corner_hz": 500,
+  "default_eq": "flat",
+  "resonance_hz": 115
+}

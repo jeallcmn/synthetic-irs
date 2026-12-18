@@ -1,0 +1,52 @@
+{
+  "type": "cabinets",
+  "name": "4x12OS oversized closed 4x12 (estimated)",
+  "coloration_ir": {
+    "name": "4x12os",
+    "mix_percent": 50
+  },
+  "speaker_centers_m": [
+    [
+      0,
+      0
+    ],
+    [
+      0.35,
+      0
+    ],
+    [
+      0,
+      0.36
+    ],
+    [
+      0.35,
+      0.36
+    ]
+  ],
+  "secondary_speaker_attenuation_db": 12,
+  "default_enclosure_coupling": false,
+  "enclosure_coupling": {
+    "interior_dimensions_m": [
+      0.797,
+      0.727,
+      0.324
+    ],
+    "speaker_origin_m": [
+      0.2235,
+      0.1835
+    ],
+    "mode_q": 6,
+    "strength_per_speaker": 0.25,
+    "include_second_depth_mode": true
+  },
+  "mic_position_m": [
+    0.0654,
+    0
+  ],
+  "effective_depth_m": 0.13,
+  "base_resonance_db": 3.8,
+  "resonance_width_octaves": 0.45,
+  "resonance_hz": 105,
+  "open_back_corner_hz": 0,
+  "default_eq": "treble-cut"
+}

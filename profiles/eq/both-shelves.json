@@ -1,0 +1,11 @@
+{
+  "type": "eq",
+  "name": "Bass boost and treble cut",
+  "low_shelf_hz": 500,
+  "low_shelf_db": 3,
+  "high_shelf_hz": 2000,
+  "high_shelf_db": 0,
+  "fizz_shelf_hz": 10000,
+  "fizz_shelf_db": -8,
+  "fizz_shelf_q": 0.707
+}

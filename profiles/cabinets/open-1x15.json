@@ -1,0 +1,23 @@
+{
+  "type": "cabinets",
+  "name": "Open-back 1x15 (estimated)",
+  "coloration_ir": {
+    "name": "open-115",
+    "mix_percent": 50
+  },
+  "speaker_centers_m": [
+    [
+      0,
+      0
+    ]
+  ],
+  "mic_position_m": [
+    0.035,
+    0
+  ],
+  "effective_depth_m": 0.15,
+  "base_resonance_db": 1.8,
+  "resonance_width_octaves": 0.45,
+  "open_back_corner_hz": 0,
+  "default_eq": "open-back"
+}

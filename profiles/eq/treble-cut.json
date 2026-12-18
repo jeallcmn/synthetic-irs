@@ -1,0 +1,11 @@
+{
+  "type": "eq",
+  "name": "Treble cut only",
+  "low_shelf_hz": 500,
+  "low_shelf_db": 0,
+  "high_shelf_hz": 2000,
+  "high_shelf_db": -3,
+  "fizz_shelf_hz": 10000,
+  "fizz_shelf_db": -16,
+  "fizz_shelf_q": 0.707
+}
