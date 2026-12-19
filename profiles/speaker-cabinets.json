@@ -16,7 +16,7 @@
     "v30": ["closed-1x12", "closed-2x12", "4x12a", "4x12os"],
     "dv77": ["closed-1x12", "closed-2x12", "4x12a", "4x12os"],
     "gb128": ["closed-1x12", "closed-2x12", "4x12a", "4x12os"],
-    "sthg": ["closed-1x12", "closed-2x12", "4x12a", "4x12os"],
+    "sthg": ["closed-1x12", "closed-2x12", "4x12a", "4x12os","open-1x12", "open-2x12"],
     "c12k": ["open-1x12", "open-2x12"],
     "c12n": ["open-1x12", "open-2x12"],
     "p12n": ["open-1x12", "open-2x12"],
